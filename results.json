@@ -1,0 +1,23 @@
+{
+  "total_records": 288532,
+  "total_clusters": 288490,
+  "golden_records": 288490,
+  "matches_found": 56,
+  "metrics": {
+    "true_positives": 58,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "cluster_purity": 1.0,
+    "total_clusters": 288490,
+    "pure_clusters": 288490,
+    "total_records": 288532,
+    "matched_records": 69,
+    "unmatched_records": 288463,
+    "evaluation_timestamp": "2026-01-06T15:45:08.516927"
+  },
+  "duration_seconds": 2710.319584608078
+}
